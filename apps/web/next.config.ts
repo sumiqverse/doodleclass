@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   transpilePackages: ['@living-canvas/protocol', '@living-canvas/teacher'],
   turbopack: {
     root: resolve(process.cwd(), '../..'),
+    resolveAlias: {
+      'three/addons/controls/OrbitControls.js': './node_modules/three/examples/jsm/controls/OrbitControls.js',
+    },
   },
 };
 
