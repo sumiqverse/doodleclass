@@ -86,9 +86,11 @@
     "react-konva": "19.3.2",
     "roughjs": "4.6.6",
     "sherpa-onnx-node": "1.13.8",
-    "sherpa-onnx-win-x64": "1.13.8",
     "three": "0.186.1",
     "zod": "4.6.7"
+  },
+  "optionalDependencies": {
+    "sherpa-onnx-win-x64": "1.13.8"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
